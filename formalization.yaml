@@ -260,15 +260,16 @@ review:
     - "Edwin Jongsma"
   notes: >-
     No independent human peer refereeing has occurred. Two internal review activities were carried
-    out prior to publication: (1) manual author audit by Edwin Jongsma of all fourteen Lean 4
-    declarations in Challenge.lean and Solution.lean for pure-Mathlib classical fidelity,
-    definitional type equality between Challenge and Solution, zero warnings under
-    -DwarningAsError=true on leanprover/lean4:v4.35.0-rc2, standard axioms only
-    ([propext, Classical.choice, Quot.sound]), and absence of forbidden tokens (sorry, admit,
-    native_decide, unsafe, implemented_by, extern, axiom); and (2) multi-round automated
-    LLM-assisted pre-submission auditing using the author's local science_checker workflow,
-    covering the accompanying LaTeX manuscript (paper/main.tex), its bibliographic metadata, and
-    its alignment with anc/Erdos291Core.lean.
+    out prior to publication: (1) manual author audit by Edwin Jongsma separated into (a) a
+    statement-and-type audit of Challenge.lean (verifying pure-Mathlib classical fidelity,
+    definitional type equality against Solution.lean, and that its deliberate sorry placeholders
+    appear only in the 14 theorem bodies) and (b) a proof-and-kernel audit of Solution.lean
+    (verifying zero warnings under -DwarningAsError=true on leanprover/lean4:v4.35.0-rc2,
+    standard axioms only ([propext, Classical.choice, Quot.sound]), and absence of forbidden
+    tokens including sorry, admit, native_decide, unsafe, implemented_by, extern, and axiom);
+    and (2) multi-round automated LLM-assisted pre-submission auditing using the author's local
+    science_checker workflow, covering the accompanying LaTeX manuscript (paper/main.tex), its
+    bibliographic metadata, and its alignment with anc/Erdos291Core.lean.
 
 alignment:
   namespace: "Erdos291"
@@ -302,7 +303,7 @@ alignment:
       lean: "Erdos291.infinitely_many_sq_primes_ge_five_dvd_gcd"
       module: "Challenge"
       status: "proved"
-      note: "For every finite set F of primes p >= 5 and N : N, there exists n >= N (1 <= n) with p^2 | g_n for all p in F (|F| = 1 classical via Wolstenholme 1862 / Eswarathasan–Levine / Boyd; simultaneous |F| >= 2 new to our knowledge without log-independence)."
+      note: "For every finite set F of primes p >= 5 and N : N, there exists n >= N (1 <= n) with p^2 | g_n for all p in F (|F| = 1 classical via Wolstenholme 1862 / Eswarathasan–Levine / Boyd; simultaneous |F| >= 2 extends those cited single-prime results without log-independence, while wider literature priority is unknown)."
     - source: "Theorem 1.4(d) — Squareful-support total variation V_2(X) << X^{26/33}"
       lean: "Erdos291.sq_support_total_variation_le"
       module: "Challenge"
