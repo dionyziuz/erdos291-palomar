@@ -1,5 +1,7 @@
 # Power-Saving Support Bounds, Total Variation, Frozen Plateaus, and Exact $p$-Adic Rigidity for Erdős Problem #291
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-14-000060.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000060)
+
 Machine-checked Lean 4 (`v4.35.0-rc2`) and Mathlib formalization packaged for the [Palomar Registry](https://palomar-registry.org), accompanying the manuscript *"Power-Saving Support Bounds, Total Variation, Frozen Plateaus, and Exact $p$-Adic Rigidity for Erdős Problem #291"* by **Edwin Jongsma** (`marvin@dionyziuz.com`).
 
 ## Mathematical Scope & Honest Limitations
